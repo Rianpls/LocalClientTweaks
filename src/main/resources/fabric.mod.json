@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "localclienttweaks",
+  "version": "${version}",
+  "name": "Local Client Tweaks",
+  "description": "Local-only client tweaks: nicknames, chat text replacement and copy tools for Fabric 1.21.5-1.21.8",
+  "authors": [
+    "Rianpls"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.rianpls.localclienttweaks.LocalClientTweaksClient"
+    ]
+  },
+  "mixins": [
+    "localclienttweaks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": ">=1.21.5 <1.21.9",
+    "java": ">=21"
+  }
+}

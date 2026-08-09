@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+.gradle-home/
+build/
+
+# Loom / runtime
+run/
+logs/
+
+# Local scratch
+.tmp/
+backups/
+
+# IDE
+.idea/
+.vscode/
+*.iml
